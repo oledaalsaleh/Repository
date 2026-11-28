@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated_at": "2026-11-28T00:20:36",
+  "generated_at": "2026-11-29T02:39:43",
   "stores": {
     "BİM": {
       "slug": "bim",
       "color": "#E30613",
       "status": "ok",
       "catalogs": 14,
-      "pages": 36,
+      "pages": 34,
       "sources": [
         "bim_official"
       ]
@@ -26,8 +26,8 @@
       "slug": "sok",
       "color": "#FFC20E",
       "status": "ok",
-      "catalogs": 2,
-      "pages": 6,
+      "catalogs": 3,
+      "pages": 10,
       "sources": [
         "aktuel_urunler_rss"
       ]
@@ -181,7 +181,7 @@
       "kind": "aktuel",
       "valid_from": "2026-11-29",
       "valid_to": "2026-12-05",
-      "status": "upcoming",
+      "status": "active",
       "source": "bim_official",
       "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
       "first_seen": "2026-11-20T14:35:51",
@@ -206,6 +206,29 @@
           "url": "https://cdn1.bim.com.tr/uploads/afisler/0e1123c4-1d45-4473-89e3-bf91934df825.jpg",
           "width": 940,
           "height": 1410
+        }
+      ]
+    },
+    {
+      "id": "0eb4c159a418b44b",
+      "store": "BİM",
+      "title": "BİM 29 Kasım-28 Aralık İndirim",
+      "kind": "indirim",
+      "valid_from": "2026-11-29",
+      "valid_to": "2026-12-28",
+      "status": "active",
+      "source": "bim_official",
+      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
+      "first_seen": "2026-11-29T02:39:43",
+      "stale": false,
+      "page_count": 1,
+      "cover": "https://cdn1.bim.com.tr/uploads/afisler/90d10f79-35f0-4193-a2c5-59c4654d6770.jpg",
+      "pages": [
+        {
+          "index": 1,
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/90d10f79-35f0-4193-a2c5-59c4654d6770.jpg",
+          "width": 940,
+          "height": 1170
         }
       ]
     },
@@ -373,41 +396,6 @@
         {
           "index": 3,
           "url": "https://cdn1.bim.com.tr/uploads/afisler/5ce977ac-5cf7-4507-b91a-f0a686ad5577.jpg",
-          "width": 940,
-          "height": 1410
-        }
-      ]
-    },
-    {
-      "id": "1fd3322ffab508ba",
-      "store": "BİM",
-      "title": "BİM 22 Kasım Pazar Aktüel Ürünler",
-      "kind": "aktuel",
-      "valid_from": "2026-11-22",
-      "valid_to": "2026-11-28",
-      "status": "active",
-      "source": "bim_official",
-      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
-      "first_seen": "2026-11-13T04:49:27",
-      "stale": false,
-      "page_count": 3,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/5087fb47-e1d9-4ce2-9128-ba95be0fbe79.jpg",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/5087fb47-e1d9-4ce2-9128-ba95be0fbe79.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 2,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/61ea4622-fecc-4a48-b009-04e9606cb1d2.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 3,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/209b485c-5ab1-4130-bd7b-a30abd3a71c0.jpg",
           "width": 940,
           "height": 1410
         }
@@ -608,6 +596,47 @@
           "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-26-Kasim-2026-Aktuel-urunler-com-katalogu-4.webp",
           "width": 1500,
           "height": 2249
+        }
+      ]
+    },
+    {
+      "id": "1baf87c11d9135bf",
+      "store": "ŞOK",
+      "title": "ŞOK 2 Aralık 2026 Aktüel Ürünler Kataloğu",
+      "kind": "aktuel",
+      "valid_from": "2026-12-02",
+      "valid_to": "2026-12-08",
+      "status": "upcoming",
+      "source": "aktuel_urunler_rss",
+      "source_url": "https://aktuel-urunler.com/sok-2-aralik-2026-aktuel-urunler-katalogu/",
+      "first_seen": "2026-11-29T02:39:43",
+      "stale": false,
+      "page_count": 4,
+      "cover": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-1.webp",
+      "pages": [
+        {
+          "index": 1,
+          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-1.webp",
+          "width": 1500,
+          "height": 2162
+        },
+        {
+          "index": 2,
+          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-2.webp",
+          "width": 1500,
+          "height": 2162
+        },
+        {
+          "index": 3,
+          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-3.webp",
+          "width": 1500,
+          "height": 2162
+        },
+        {
+          "index": 4,
+          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-4.webp",
+          "width": 1500,
+          "height": 2162
         }
       ]
     },
