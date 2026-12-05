@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-04T12:40:02",
+  "generated_at": "2026-12-05T05:54:13",
   "stores": {
     "BİM": {
       "slug": "bim",
@@ -16,16 +16,16 @@
       "slug": "a101",
       "color": "#00A0E3",
       "status": "stale",
-      "catalogs": 2,
-      "pages": 8,
+      "catalogs": 1,
+      "pages": 5,
       "sources": []
     },
     "ŞOK": {
       "slug": "sok",
       "color": "#FFC20E",
       "status": "stale",
-      "catalogs": 2,
-      "pages": 6,
+      "catalogs": 1,
+      "pages": 4,
       "sources": []
     }
   },
@@ -173,6 +173,29 @@
           "url": "https://cdn1.bim.com.tr/uploads/afisler/beb1d891-8fbb-4713-9792-d5aad5fc6be6.jpg",
           "width": 940,
           "height": 1410
+        }
+      ]
+    },
+    {
+      "id": "f807e040408df941",
+      "store": "BİM",
+      "title": "BİM 05-11 Aralık İndirim",
+      "kind": "indirim",
+      "valid_from": "2026-12-05",
+      "valid_to": "2026-12-11",
+      "status": "active",
+      "source": "bim_official",
+      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
+      "first_seen": "2026-12-05T05:54:13",
+      "stale": false,
+      "page_count": 1,
+      "cover": "https://cdn1.bim.com.tr/uploads/afisler/21e5137f-926c-4233-bbda-af1569060b0c.jpg",
+      "pages": [
+        {
+          "index": 1,
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/21e5137f-926c-4233-bbda-af1569060b0c.jpg",
+          "width": 940,
+          "height": 1175
         }
       ]
     },
@@ -380,29 +403,6 @@
       ]
     },
     {
-      "id": "1613f5d1d72561cf",
-      "store": "BİM",
-      "title": "BİM 28 Kasım-04 Aralık İndirim",
-      "kind": "indirim",
-      "valid_from": "2026-11-28",
-      "valid_to": "2026-12-04",
-      "status": "active",
-      "source": "bim_official",
-      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
-      "first_seen": "2026-11-28T00:20:36",
-      "stale": false,
-      "page_count": 1,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/932fd7a2-ae63-4b0c-9c4a-4880e143e6f2.jpg",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/932fd7a2-ae63-4b0c-9c4a-4880e143e6f2.jpg",
-          "width": 940,
-          "height": 1175
-        }
-      ]
-    },
-    {
       "id": "1dfb6a399d031080",
       "store": "BİM",
       "title": "BİM 20 Kasım-20 Aralık İndirim",
@@ -479,41 +479,6 @@
       ]
     },
     {
-      "id": "73c69d7aa127abbf",
-      "store": "A101",
-      "title": "A101 28 Kasım 2026 Aktüel Ürünler Kataloğu",
-      "kind": "hafta_sonu",
-      "valid_from": "2026-11-28",
-      "valid_to": "2026-12-04",
-      "status": "active",
-      "source": "aktuel_urunler_rss",
-      "source_url": "https://aktuel-urunler.com/a101-28-kasim-2026-aktuel-urunler-katalogu/",
-      "first_seen": "2026-11-28T00:20:36",
-      "stale": true,
-      "page_count": 3,
-      "cover": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-28-Kasim-2026-1.webp",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-28-Kasim-2026-1.webp",
-          "width": 1500,
-          "height": 2249
-        },
-        {
-          "index": 2,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-28-Kasim-2026-2.webp",
-          "width": 1500,
-          "height": 2249
-        },
-        {
-          "index": 3,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-28-Kasim-2026-3.webp",
-          "width": 1500,
-          "height": 2249
-        }
-      ]
-    },
-    {
       "id": "1baf87c11d9135bf",
       "store": "ŞOK",
       "title": "ŞOK 2 Aralık 2026 Aktüel Ürünler Kataloğu",
@@ -549,35 +514,6 @@
         {
           "index": 4,
           "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-4.webp",
-          "width": 1500,
-          "height": 2162
-        }
-      ]
-    },
-    {
-      "id": "e43032b24f5f1a55",
-      "store": "ŞOK",
-      "title": "ŞOK 28 Kasım 2026 Aktüel Ürünler Kataloğu",
-      "kind": "hafta_sonu",
-      "valid_from": "2026-11-28",
-      "valid_to": "2026-12-04",
-      "status": "active",
-      "source": "aktuel_urunler_rss",
-      "source_url": "https://aktuel-urunler.com/sok-28-kasim-2026-aktuel-urunler-katalogu/",
-      "first_seen": "2026-11-24T16:40:02",
-      "stale": true,
-      "page_count": 2,
-      "cover": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-28-Kasim-2026-Hafta-Sonu-Katalog-1.webp",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-28-Kasim-2026-Hafta-Sonu-Katalog-1.webp",
-          "width": 1500,
-          "height": 2162
-        },
-        {
-          "index": 2,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-28-Kasim-2026-Hafta-Sonu-Katalog-2.webp",
           "width": 1500,
           "height": 2162
         }
