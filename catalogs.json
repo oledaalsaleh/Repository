@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-05T05:54:13",
+  "generated_at": "2026-12-06T05:19:21",
   "stores": {
     "BİM": {
       "slug": "bim",
@@ -30,6 +30,41 @@
     }
   },
   "catalogs": [
+    {
+      "id": "e585ebd4e932abf1",
+      "store": "BİM",
+      "title": "BİM 13 Aralık Pazar Aktüel Ürünler",
+      "kind": "aktuel",
+      "valid_from": "2026-12-13",
+      "valid_to": "2026-12-19",
+      "status": "upcoming",
+      "source": "bim_official",
+      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
+      "first_seen": "2026-12-06T05:19:21",
+      "stale": false,
+      "page_count": 3,
+      "cover": "https://cdn1.bim.com.tr/uploads/afisler/f1bfea53-02db-481d-baa8-3fd16e785b1e.jpg",
+      "pages": [
+        {
+          "index": 1,
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/f1bfea53-02db-481d-baa8-3fd16e785b1e.jpg",
+          "width": 940,
+          "height": 1410
+        },
+        {
+          "index": 2,
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/1b00cdee-509f-441d-b404-7002842c6521.jpg",
+          "width": 940,
+          "height": 1410
+        },
+        {
+          "index": 3,
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/d90811db-94c8-4a59-9041-8aa54fd1509e.jpg",
+          "width": 940,
+          "height": 1409
+        }
+      ]
+    },
     {
       "id": "5f56ed0a50f47cbe",
       "store": "BİM",
@@ -136,7 +171,7 @@
       "kind": "aktuel",
       "valid_from": "2026-12-06",
       "valid_to": "2026-12-12",
-      "status": "upcoming",
+      "status": "active",
       "source": "bim_official",
       "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
       "first_seen": "2026-11-28T00:20:36",
@@ -341,41 +376,6 @@
           "url": "https://cdn1.bim.com.tr/uploads/afisler/320086e9-4e0c-4864-a4ea-c04f24462423.jpg",
           "width": 940,
           "height": 1175
-        }
-      ]
-    },
-    {
-      "id": "f59a31f031bdf9b3",
-      "store": "BİM",
-      "title": "BİM 29 Kasım Pazar Aktüel Ürünler",
-      "kind": "aktuel",
-      "valid_from": "2026-11-29",
-      "valid_to": "2026-12-05",
-      "status": "active",
-      "source": "bim_official",
-      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
-      "first_seen": "2026-11-20T14:35:51",
-      "stale": false,
-      "page_count": 3,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/a09e07f0-3e3e-4bc8-89e8-57cbde0f770d.jpg",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/a09e07f0-3e3e-4bc8-89e8-57cbde0f770d.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 2,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/94237bc9-f270-43c9-bb72-c6de79857bb5.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 3,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/0e1123c4-1d45-4473-89e3-bf91934df825.jpg",
-          "width": 940,
-          "height": 1410
         }
       ]
     },
