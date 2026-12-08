@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-08T07:22:06",
+  "generated_at": "2026-12-08T21:20:03",
   "stores": {
     "BİM": {
       "slug": "bim",
       "color": "#E30613",
       "status": "ok",
-      "catalogs": 13,
-      "pages": 31,
+      "catalogs": 14,
+      "pages": 32,
       "sources": [
         "bim_official"
       ]
@@ -30,6 +30,29 @@
     }
   },
   "catalogs": [
+    {
+      "id": "77922f8e5c635c7e",
+      "store": "BİM",
+      "title": "BİM 16 Aralık Çarşamba Aktüel Ürünler",
+      "kind": "aktuel",
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "status": "upcoming",
+      "source": "bim_official",
+      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
+      "first_seen": "2026-12-08T21:20:03",
+      "stale": false,
+      "page_count": 1,
+      "cover": "https://cdn1.bim.com.tr/uploads/afisler/e51ab2fe-4fad-45d9-9087-af95e99bdd9a.jpg",
+      "pages": [
+        {
+          "index": 1,
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/e51ab2fe-4fad-45d9-9087-af95e99bdd9a.jpg",
+          "width": 940,
+          "height": 1410
+        }
+      ]
+    },
     {
       "id": "7d50a263bb5d0ba2",
       "store": "BİM",
@@ -94,7 +117,7 @@
         },
         {
           "index": 2,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/1b00cdee-509f-441d-b404-7002842c6521.jpg",
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/7e1a45cb-85c1-4f31-8298-919ca6bba254.jpg",
           "width": 940,
           "height": 1410
         },
