@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-07T16:19:13",
+  "generated_at": "2026-12-08T07:22:06",
   "stores": {
     "BİM": {
       "slug": "bim",
       "color": "#E30613",
       "status": "ok",
-      "catalogs": 14,
-      "pages": 34,
+      "catalogs": 13,
+      "pages": 31,
       "sources": [
         "bim_official"
       ]
@@ -177,7 +177,7 @@
       "kind": "aktuel",
       "valid_from": "2026-12-08",
       "valid_to": "2026-12-14",
-      "status": "upcoming",
+      "status": "active",
       "source": "bim_official",
       "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
       "first_seen": "2026-11-30T03:10:49",
@@ -357,41 +357,6 @@
         {
           "index": 1,
           "url": "https://cdn1.bim.com.tr/uploads/afisler/e75440a4-4313-46fb-bc88-24aebb375920.jpg",
-          "width": 940,
-          "height": 1410
-        }
-      ]
-    },
-    {
-      "id": "c96779e403553444",
-      "store": "BİM",
-      "title": "BİM 01 Aralık Salı Aktüel Ürünler",
-      "kind": "aktuel",
-      "valid_from": "2026-12-01",
-      "valid_to": "2026-12-07",
-      "status": "active",
-      "source": "bim_official",
-      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
-      "first_seen": "2026-11-23T04:40:32",
-      "stale": false,
-      "page_count": 3,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/e49bf59b-503e-4db0-a367-204f83a8273e.jpg",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/e49bf59b-503e-4db0-a367-204f83a8273e.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 2,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/196dc080-2ee9-4a50-8e6c-7555f6d11b9d.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 3,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/675bad98-8e6f-4b55-8414-4611f29039b7.jpg",
           "width": 940,
           "height": 1410
         }
