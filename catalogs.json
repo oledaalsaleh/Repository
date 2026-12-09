@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-08T21:20:03",
+  "generated_at": "2026-12-09T08:42:12",
   "stores": {
     "BİM": {
       "slug": "bim",
       "color": "#E30613",
       "status": "ok",
-      "catalogs": 14,
-      "pages": 32,
+      "catalogs": 13,
+      "pages": 31,
       "sources": [
         "bim_official"
       ]
@@ -23,9 +23,9 @@
     "ŞOK": {
       "slug": "sok",
       "color": "#FFC20E",
-      "status": "stale",
-      "catalogs": 1,
-      "pages": 4,
+      "status": "empty",
+      "catalogs": 0,
+      "pages": 0,
       "sources": []
     }
   },
@@ -177,7 +177,7 @@
       "kind": "aktuel",
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
-      "status": "upcoming",
+      "status": "active",
       "source": "bim_official",
       "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
       "first_seen": "2026-11-30T03:10:49",
@@ -363,29 +363,6 @@
       ]
     },
     {
-      "id": "32fc61e45f623bf6",
-      "store": "BİM",
-      "title": "BİM 02 Aralık Çarşamba Aktüel Ürünler",
-      "kind": "aktuel",
-      "valid_from": "2026-12-02",
-      "valid_to": "2026-12-08",
-      "status": "active",
-      "source": "bim_official",
-      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
-      "first_seen": "2026-11-23T04:40:32",
-      "stale": false,
-      "page_count": 1,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/e75440a4-4313-46fb-bc88-24aebb375920.jpg",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/e75440a4-4313-46fb-bc88-24aebb375920.jpg",
-          "width": 940,
-          "height": 1410
-        }
-      ]
-    },
-    {
       "id": "adeebf654eba907b",
       "store": "BİM",
       "title": "BİM 01-31 Aralık İndirim",
@@ -504,47 +481,6 @@
           "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-3-Aralik-2026-Aktuel-Katalog-5.webp",
           "width": 1500,
           "height": 2249
-        }
-      ]
-    },
-    {
-      "id": "1baf87c11d9135bf",
-      "store": "ŞOK",
-      "title": "ŞOK 2 Aralık 2026 Aktüel Ürünler Kataloğu",
-      "kind": "aktuel",
-      "valid_from": "2026-12-02",
-      "valid_to": "2026-12-08",
-      "status": "active",
-      "source": "aktuel_urunler_rss",
-      "source_url": "https://aktuel-urunler.com/sok-2-aralik-2026-aktuel-urunler-katalogu/",
-      "first_seen": "2026-11-29T02:39:43",
-      "stale": true,
-      "page_count": 4,
-      "cover": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-1.webp",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-1.webp",
-          "width": 1500,
-          "height": 2162
-        },
-        {
-          "index": 2,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-2.webp",
-          "width": 1500,
-          "height": 2162
-        },
-        {
-          "index": 3,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-3.webp",
-          "width": 1500,
-          "height": 2162
-        },
-        {
-          "index": 4,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/Sok-2-Aralik-2026-ilk-Katalog-4.webp",
-          "width": 1500,
-          "height": 2162
         }
       ]
     }
