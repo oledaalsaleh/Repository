@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-09T08:42:12",
+  "generated_at": "2026-12-10T12:33:20",
   "stores": {
     "BİM": {
       "slug": "bim",
@@ -15,9 +15,9 @@
     "A101": {
       "slug": "a101",
       "color": "#00A0E3",
-      "status": "stale",
-      "catalogs": 1,
-      "pages": 5,
+      "status": "empty",
+      "catalogs": 0,
+      "pages": 0,
       "sources": []
     },
     "ŞOK": {
@@ -434,53 +434,6 @@
           "url": "https://cdn1.bim.com.tr/uploads/afisler/f8a78218-6cb7-4b32-92e7-22351c2bfb2d.jpg",
           "width": 940,
           "height": 1175
-        }
-      ]
-    },
-    {
-      "id": "5ae5619a7e648a8d",
-      "store": "A101",
-      "title": "A101 3 Aralık 2026 Aktüel Ürünler Kataloğu",
-      "kind": "aktuel",
-      "valid_from": "2026-12-03",
-      "valid_to": "2026-12-09",
-      "status": "active",
-      "source": "aktuel_urunler_rss",
-      "source_url": "https://aktuel-urunler.com/a101-3-aralik-2026-aktuel-urunler-katalogu/",
-      "first_seen": "2026-11-28T00:20:36",
-      "stale": true,
-      "page_count": 5,
-      "cover": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-3-Aralik-2026-Aktuel-Katalog-1.webp",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-3-Aralik-2026-Aktuel-Katalog-1.webp",
-          "width": 1500,
-          "height": 2249
-        },
-        {
-          "index": 2,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-3-Aralik-2026-Aktuel-Katalog-2.webp",
-          "width": 1500,
-          "height": 2249
-        },
-        {
-          "index": 3,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-3-Aralik-2026-Aktuel-Katalog-3.webp",
-          "width": 1500,
-          "height": 2249
-        },
-        {
-          "index": 4,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-3-Aralik-2026-Aktuel-Katalog-4.webp",
-          "width": 1500,
-          "height": 2249
-        },
-        {
-          "index": 5,
-          "url": "https://aktuel-urunler.com/wp-diger/uploads/2026/11/A101-3-Aralik-2026-Aktuel-Katalog-5.webp",
-          "width": 1500,
-          "height": 2249
         }
       ]
     }
