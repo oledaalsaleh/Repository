@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-14T16:59:42",
+  "generated_at": "2026-12-15T14:59:40",
   "stores": {
     "BİM": {
       "slug": "bim",
       "color": "#E30613",
       "status": "ok",
-      "catalogs": 16,
-      "pages": 41,
+      "catalogs": 14,
+      "pages": 33,
       "sources": [
         "bim_official"
       ]
@@ -88,7 +88,7 @@
         },
         {
           "index": 4,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/87037992-88df-488f-be33-c6c4ea94eb62.jpg",
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/e56b7d5e-298b-4864-9bb4-8e426dc320ca.jpg",
           "width": 940,
           "height": 1409
         }
@@ -200,7 +200,7 @@
       "kind": "aktuel",
       "valid_from": "2026-12-15",
       "valid_to": "2026-12-21",
-      "status": "upcoming",
+      "status": "active",
       "source": "bim_official",
       "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
       "first_seen": "2026-12-07T05:32:01",
@@ -340,53 +340,6 @@
       ]
     },
     {
-      "id": "1b132f3f158136fe",
-      "store": "BİM",
-      "title": "BİM 11-14 Aralık İndirim",
-      "kind": "indirim",
-      "valid_from": "2026-12-11",
-      "valid_to": "2026-12-14",
-      "status": "active",
-      "source": "bim_official",
-      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
-      "first_seen": "2026-12-11T08:51:15",
-      "stale": false,
-      "page_count": 5,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/38999147-c319-4b0d-b184-2ec3c0322a07.jpg",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/38999147-c319-4b0d-b184-2ec3c0322a07.jpg",
-          "width": 940,
-          "height": 1175
-        },
-        {
-          "index": 2,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/b472cb22-7bad-4d3e-8286-8142b3b0e039.jpg",
-          "width": 940,
-          "height": 1175
-        },
-        {
-          "index": 3,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/3562624c-6bdf-4379-ad3e-84206534ebaf.jpg",
-          "width": 940,
-          "height": 1175
-        },
-        {
-          "index": 4,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/314a632b-9b60-4195-a68b-9f6333355598.jpg",
-          "width": 940,
-          "height": 1175
-        },
-        {
-          "index": 5,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/f9a1033e-9520-4ff7-90a0-e8e9e9e354fa.jpg",
-          "width": 940,
-          "height": 1175
-        }
-      ]
-    },
-    {
       "id": "166570847f5bfc75",
       "store": "BİM",
       "title": "BİM 09 Aralık Çarşamba Aktüel Ürünler",
@@ -404,41 +357,6 @@
         {
           "index": 1,
           "url": "https://cdn1.bim.com.tr/uploads/afisler/5a5a2dcb-9d30-41d7-9d6d-125f9ce2b1d6.jpg",
-          "width": 940,
-          "height": 1410
-        }
-      ]
-    },
-    {
-      "id": "444550a6a0b4a565",
-      "store": "BİM",
-      "title": "BİM 08 Aralık Salı Aktüel Ürünler",
-      "kind": "aktuel",
-      "valid_from": "2026-12-08",
-      "valid_to": "2026-12-14",
-      "status": "active",
-      "source": "bim_official",
-      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
-      "first_seen": "2026-11-30T03:10:49",
-      "stale": false,
-      "page_count": 3,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/cf09452c-e7bb-4407-8fcf-6d05bd694ee3.jpg",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/cf09452c-e7bb-4407-8fcf-6d05bd694ee3.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 2,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/be85086c-0270-4cbf-8f02-f1536ef18352.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 3,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/758a3f36-35b3-43e7-bbf0-960bdbb96397.jpg",
           "width": 940,
           "height": 1410
         }
