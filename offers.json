@@ -442,23 +442,6 @@
     "height": 1410
   },
   {
-    "id": "f39ae68a0597b21b",
-    "catalog_id": "166570847f5bfc75",
-    "store": "BİM",
-    "title": "BİM 09 Aralık Çarşamba Aktüel Ürünler - Sayfa 1",
-    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/5a5a2dcb-9d30-41d7-9d6d-125f9ce2b1d6.jpg",
-    "page": 1,
-    "page_count": 1,
-    "kind": "aktuel",
-    "valid_from": "2026-12-09",
-    "valid_to": "2026-12-15",
-    "valid_date": "15.12.2026",
-    "created_at": "2026-12-09 00:00:00",
-    "source": "bim_official",
-    "width": 940,
-    "height": 1410
-  },
-  {
     "id": "d36f63cf28179a48",
     "catalog_id": "766a45f52b4c3dab",
     "store": "BİM",
