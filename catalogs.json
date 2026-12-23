@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-23T02:03:18",
+  "generated_at": "2026-12-23T16:45:13",
   "stores": {
     "BİM": {
       "slug": "bim",
@@ -210,7 +210,7 @@
         },
         {
           "index": 2,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/33f016f2-059f-4124-905d-94b2fee47f3c.jpg",
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/fb2b0a2d-2c49-45af-8c41-0437f2a63ea5.jpg",
           "width": 940,
           "height": 1410
         },
