@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-26T04:09:39",
+  "generated_at": "2026-12-26T12:54:51",
   "stores": {
     "BİM": {
       "slug": "bim",
@@ -218,11 +218,11 @@
       "first_seen": "2026-12-26T04:09:39",
       "stale": false,
       "page_count": 1,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/834e0868-f99d-4689-b94b-9ad3a1f26daa.jpg",
+      "cover": "https://cdn1.bim.com.tr/uploads/afisler/fd4823d1-08c6-49fb-8171-080ed0d78039.jpg",
       "pages": [
         {
           "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/834e0868-f99d-4689-b94b-9ad3a1f26daa.jpg",
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/fd4823d1-08c6-49fb-8171-080ed0d78039.jpg",
           "width": 940,
           "height": 1175
         }
