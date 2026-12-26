@@ -255,6 +255,23 @@
     "height": 1410
   },
   {
+    "id": "d34034e858c4aca7",
+    "catalog_id": "d2c1c1f3cbb9d8cb",
+    "store": "BİM",
+    "title": "BİM 26 Aralık-01 Ocak İndirim - Sayfa 1",
+    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/834e0868-f99d-4689-b94b-9ad3a1f26daa.jpg",
+    "page": 1,
+    "page_count": 1,
+    "kind": "indirim",
+    "valid_from": "2026-12-26",
+    "valid_to": "2027-01-01",
+    "valid_date": "01.01.2027",
+    "created_at": "2026-12-26 04:09:39",
+    "source": "bim_official",
+    "width": 940,
+    "height": 1175
+  },
+  {
     "id": "2c141c69bdc9358b",
     "catalog_id": "78934fef385bf273",
     "store": "BİM",
@@ -525,23 +542,6 @@
     "source": "bim_official",
     "width": 940,
     "height": 1410
-  },
-  {
-    "id": "db16f2cbeaa75259",
-    "catalog_id": "e3932d7071d8e08e",
-    "store": "BİM",
-    "title": "BİM 19-25 Aralık İndirim - Sayfa 1",
-    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/05d9bea2-d6d6-42cd-a7ab-dd1371e9d656.jpg",
-    "page": 1,
-    "page_count": 1,
-    "kind": "indirim",
-    "valid_from": "2026-12-19",
-    "valid_to": "2026-12-25",
-    "valid_date": "25.12.2026",
-    "created_at": "2026-12-19 00:57:38",
-    "source": "bim_official",
-    "width": 940,
-    "height": 1175
   },
   {
     "id": "d36f63cf28179a48",
