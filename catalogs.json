@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-26T12:54:51",
+  "generated_at": "2026-12-27T00:47:38",
   "stores": {
     "BİM": {
       "slug": "bim",
       "color": "#E30613",
       "status": "ok",
-      "catalogs": 14,
-      "pages": 36,
+      "catalogs": 13,
+      "pages": 33,
       "sources": [
         "bim_official"
       ]
@@ -183,7 +183,7 @@
       "kind": "aktuel",
       "valid_from": "2026-12-27",
       "valid_to": "2027-01-02",
-      "status": "upcoming",
+      "status": "active",
       "source": "bim_official",
       "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
       "first_seen": "2026-12-18T03:31:58",
@@ -371,41 +371,6 @@
           "url": "https://cdn1.bim.com.tr/uploads/afisler/fc7ac3dd-6ccb-49c9-8fa8-deb93508c6e3.jpg",
           "width": 940,
           "height": 1409
-        }
-      ]
-    },
-    {
-      "id": "ac43108f52a2a058",
-      "store": "BİM",
-      "title": "BİM 20 Aralık Pazar Aktüel Ürünler",
-      "kind": "aktuel",
-      "valid_from": "2026-12-20",
-      "valid_to": "2026-12-26",
-      "status": "active",
-      "source": "bim_official",
-      "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
-      "first_seen": "2026-12-13T08:57:12",
-      "stale": false,
-      "page_count": 3,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/1a475d47-12f7-43ae-880a-10f4e41671b8.jpg",
-      "pages": [
-        {
-          "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/1a475d47-12f7-43ae-880a-10f4e41671b8.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 2,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/ae3007e8-b7e0-42a8-a33a-e63b5f3407cf.jpg",
-          "width": 940,
-          "height": 1410
-        },
-        {
-          "index": 3,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/6dc868cf-57e8-4cbe-9076-186f8db0c4a2.jpg",
-          "width": 940,
-          "height": 1410
         }
       ]
     },
