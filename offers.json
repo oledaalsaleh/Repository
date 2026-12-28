@@ -187,13 +187,13 @@
     "height": 1410
   },
   {
-    "id": "ce519613d1a0c3df",
+    "id": "89e4b3a6c3812744",
     "catalog_id": "260a7235c2ec9d1a",
     "store": "BİM",
     "title": "BİM 30 Aralık Çarşamba Aktüel Ürünler - Sayfa 1",
-    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/7f5616af-ff2a-453b-8a87-718a501f5b55.jpg",
+    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/a2c24f52-c5d0-46c9-aa60-ecce1598b18f.jpg",
     "page": 1,
-    "page_count": 2,
+    "page_count": 3,
     "kind": "aktuel",
     "valid_from": "2026-12-30",
     "valid_to": "2027-01-05",
@@ -204,13 +204,13 @@
     "height": 1410
   },
   {
-    "id": "dc356464aa5e34ca",
+    "id": "0724dc0f1574c8c8",
     "catalog_id": "260a7235c2ec9d1a",
     "store": "BİM",
     "title": "BİM 30 Aralık Çarşamba Aktüel Ürünler - Sayfa 2",
-    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/0ed6031d-f814-4b7a-9eaa-ebcd32706f28.jpg",
+    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/533c2af8-990c-4d36-9069-78544fec7ec7.jpg",
     "page": 2,
-    "page_count": 2,
+    "page_count": 3,
     "kind": "aktuel",
     "valid_from": "2026-12-30",
     "valid_to": "2027-01-05",
@@ -221,11 +221,28 @@
     "height": 1175
   },
   {
-    "id": "db1b17f6867ab972",
+    "id": "90ab82036510d772",
+    "catalog_id": "260a7235c2ec9d1a",
+    "store": "BİM",
+    "title": "BİM 30 Aralık Çarşamba Aktüel Ürünler - Sayfa 3",
+    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/ccc5341c-0169-4a50-95cc-ce2e59fa0006.jpg",
+    "page": 3,
+    "page_count": 3,
+    "kind": "aktuel",
+    "valid_from": "2026-12-30",
+    "valid_to": "2027-01-05",
+    "valid_date": "05.01.2027",
+    "created_at": "2026-12-30 00:00:00",
+    "source": "bim_official",
+    "width": 940,
+    "height": 1175
+  },
+  {
+    "id": "6db9eccaaecda01d",
     "catalog_id": "f4394c6c3fdf7413",
     "store": "BİM",
     "title": "BİM 29 Aralık Salı Aktüel Ürünler - Sayfa 1",
-    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/f2bdd7e1-70bc-4a1f-b02a-eaec4833517f.jpg",
+    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/d13edaff-6e03-4edb-be56-3363f99d60bf.jpg",
     "page": 1,
     "page_count": 4,
     "kind": "aktuel",
@@ -272,11 +289,11 @@
     "height": 1410
   },
   {
-    "id": "111523a6467a5418",
+    "id": "ef6d91873a86f313",
     "catalog_id": "f4394c6c3fdf7413",
     "store": "BİM",
     "title": "BİM 29 Aralık Salı Aktüel Ürünler - Sayfa 4",
-    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/7b17df38-7335-43c3-8353-7052061e9a7d.jpg",
+    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/00f35b62-da23-4d15-8e22-cbb2b5eaef17.jpg",
     "page": 4,
     "page_count": 4,
     "kind": "aktuel",
@@ -286,7 +303,7 @@
     "created_at": "2026-12-29 00:00:00",
     "source": "bim_official",
     "width": 940,
-    "height": 1409
+    "height": 1410
   },
   {
     "id": "ff2da3d21d44fcb7",

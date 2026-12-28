@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-28T04:03:26",
+  "generated_at": "2026-12-28T14:25:47",
   "stores": {
     "BİM": {
       "slug": "bim",
       "color": "#E30613",
       "status": "ok",
       "catalogs": 15,
-      "pages": 37,
+      "pages": 38,
       "sources": [
         "bim_official"
       ]
@@ -176,18 +176,24 @@
       "source_url": "https://www.bim.com.tr/Categories/680/afisler.aspx",
       "first_seen": "2026-12-21T00:34:42",
       "stale": false,
-      "page_count": 2,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/7f5616af-ff2a-453b-8a87-718a501f5b55.jpg",
+      "page_count": 3,
+      "cover": "https://cdn1.bim.com.tr/uploads/afisler/a2c24f52-c5d0-46c9-aa60-ecce1598b18f.jpg",
       "pages": [
         {
           "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/7f5616af-ff2a-453b-8a87-718a501f5b55.jpg",
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/a2c24f52-c5d0-46c9-aa60-ecce1598b18f.jpg",
           "width": 940,
           "height": 1410
         },
         {
           "index": 2,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/0ed6031d-f814-4b7a-9eaa-ebcd32706f28.jpg",
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/533c2af8-990c-4d36-9069-78544fec7ec7.jpg",
+          "width": 940,
+          "height": 1175
+        },
+        {
+          "index": 3,
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/ccc5341c-0169-4a50-95cc-ce2e59fa0006.jpg",
           "width": 940,
           "height": 1175
         }
@@ -206,11 +212,11 @@
       "first_seen": "2026-12-21T00:34:42",
       "stale": false,
       "page_count": 4,
-      "cover": "https://cdn1.bim.com.tr/uploads/afisler/f2bdd7e1-70bc-4a1f-b02a-eaec4833517f.jpg",
+      "cover": "https://cdn1.bim.com.tr/uploads/afisler/d13edaff-6e03-4edb-be56-3363f99d60bf.jpg",
       "pages": [
         {
           "index": 1,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/f2bdd7e1-70bc-4a1f-b02a-eaec4833517f.jpg",
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/d13edaff-6e03-4edb-be56-3363f99d60bf.jpg",
           "width": 940,
           "height": 1410
         },
@@ -228,9 +234,9 @@
         },
         {
           "index": 4,
-          "url": "https://cdn1.bim.com.tr/uploads/afisler/7b17df38-7335-43c3-8353-7052061e9a7d.jpg",
+          "url": "https://cdn1.bim.com.tr/uploads/afisler/00f35b62-da23-4d15-8e22-cbb2b5eaef17.jpg",
           "width": 940,
-          "height": 1409
+          "height": 1410
         }
       ]
     },
