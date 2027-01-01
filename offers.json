@@ -204,6 +204,40 @@
     "height": 1410
   },
   {
+    "id": "309098650083bdbf",
+    "catalog_id": "c3f34d8b14b70f0f",
+    "store": "BİM",
+    "title": "BİM 02-08 Ocak İndirim - Sayfa 1",
+    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/84c118eb-97e9-47e7-9081-63e82244030d.jpg",
+    "page": 1,
+    "page_count": 2,
+    "kind": "indirim",
+    "valid_from": "2027-01-02",
+    "valid_to": "2027-01-08",
+    "valid_date": "08.01.2027",
+    "created_at": "2027-01-02 02:35:03",
+    "source": "bim_official",
+    "width": 940,
+    "height": 1175
+  },
+  {
+    "id": "3819c9ea21eda19c",
+    "catalog_id": "c3f34d8b14b70f0f",
+    "store": "BİM",
+    "title": "BİM 02-08 Ocak İndirim - Sayfa 2",
+    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/e9dfdf3e-a297-4e76-ab2b-0bb3cfb009c8.jpg",
+    "page": 2,
+    "page_count": 2,
+    "kind": "indirim",
+    "valid_from": "2027-01-02",
+    "valid_to": "2027-01-08",
+    "valid_date": "08.01.2027",
+    "created_at": "2027-01-02 02:35:03",
+    "source": "bim_official",
+    "width": 940,
+    "height": 1175
+  },
+  {
     "id": "d3411ae0e3a3bfa8",
     "catalog_id": "6d67f14788f489c3",
     "store": "BİM",
@@ -440,22 +474,5 @@
     "source": "bim_official",
     "width": 940,
     "height": 1410
-  },
-  {
-    "id": "9408ca3f0f421d0e",
-    "catalog_id": "d2c1c1f3cbb9d8cb",
-    "store": "BİM",
-    "title": "BİM 26 Aralık-01 Ocak İndirim - Sayfa 1",
-    "image_url": "https://cdn1.bim.com.tr/uploads/afisler/fd4823d1-08c6-49fb-8171-080ed0d78039.jpg",
-    "page": 1,
-    "page_count": 1,
-    "kind": "indirim",
-    "valid_from": "2026-12-26",
-    "valid_to": "2027-01-01",
-    "valid_date": "01.01.2027",
-    "created_at": "2026-12-26 04:09:39",
-    "source": "bim_official",
-    "width": 940,
-    "height": 1175
   }
 ]
